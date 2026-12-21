@@ -1,0 +1,6 @@
+# pack files are hashed (sha256 in pack.json): never let git rewrite them
+packs/** -text
+dist/** binary
+*.py text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf

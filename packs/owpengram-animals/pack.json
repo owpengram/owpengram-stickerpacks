@@ -1,0 +1,729 @@
+{
+  "format": 1,
+  "pack_id": "owpengram-animals",
+  "kind": "stickers",
+  "name": "Animals",
+  "version": 1,
+  "author": "OwpenGram",
+  "description": "30 animated animal stickers with a white outline and English search keywords.",
+  "license": "MIT",
+  "license_note": "Made from Microsoft Fluent Emoji (MIT License, Copyright (c) Microsoft Corporation). Not affiliated with or endorsed by Microsoft.",
+  "homepage": "https://github.com/owpengram/owpengram-stickerpacks",
+  "sets": [
+    {
+      "id": 1279555253068482821,
+      "access_hash": -3793751805060948150,
+      "short_name": "BasicAnimals",
+      "title": "Animals",
+      "type": "stickers",
+      "format": "video",
+      "official": true,
+      "featured": true,
+      "featured_order": 100,
+      "installed_by_default": false,
+      "thumb_document_id": 4325618064904712718,
+      "items": [
+        {
+          "document_id": 4335264020208670517,
+          "access_hash": 2604225193891514269,
+          "name": "laughing cat",
+          "file": "BasicAnimals/cat-with-tears-of-joy.webm",
+          "sha256": "9c48c3dd7d794b5167456b4fdf376b95cafe8a30b275b5428a6aa73b314f0ed0",
+          "size": 88640,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.042,
+          "emoji": [
+            "😹",
+            "😂",
+            "🤣",
+            "🐱"
+          ],
+          "keywords": [
+            "cat",
+            "kitty",
+            "lol",
+            "laugh"
+          ],
+          "thumb": "BasicAnimals/cat-with-tears-of-joy.thumb.webp",
+          "thumb_sha256": "60eb8072f8d9496d7b3a30adac40327086f21aa518a526b77f73ac43c56e7a85",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1909822779282092717,
+          "access_hash": -1238026711955887181,
+          "name": "cat in love",
+          "file": "BasicAnimals/smiling-cat-with-heart-eyes.webm",
+          "sha256": "d28c40308c7ba21072dced2e4c185515483d1fba9651f289e2b04208d08e13f5",
+          "size": 87434,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐱",
+            "😻",
+            "😍",
+            "🥰"
+          ],
+          "alt": "😻",
+          "keywords": [
+            "cat",
+            "kitty",
+            "love"
+          ],
+          "thumb": "BasicAnimals/smiling-cat-with-heart-eyes.thumb.webp",
+          "thumb_sha256": "e4b8bb1d9cbfd83ae2fdae8b4530df63cebc717ef47c08d9a708fd343437697b",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 2194383449167883475,
+          "access_hash": -6191280068552839935,
+          "name": "shocked cat",
+          "file": "BasicAnimals/weary-cat.webm",
+          "sha256": "f9c3d25f1087f256d59a0a50a4d424e5e1525739b7f6617f0f099a7095baef59",
+          "size": 107293,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.667,
+          "emoji": [
+            "🐱",
+            "🙀",
+            "😱",
+            "😨"
+          ],
+          "alt": "🙀",
+          "keywords": [
+            "cat",
+            "kitty",
+            "shock",
+            "omg"
+          ],
+          "thumb": "BasicAnimals/weary-cat.thumb.webp",
+          "thumb_sha256": "d6e0e043619535b09f689907feb8567bc3688865288f4218bda392db11f0d962",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4041176319302752535,
+          "access_hash": 8019537851919337193,
+          "name": "cat",
+          "file": "BasicAnimals/cat.webm",
+          "sha256": "9656c3e92d952ae87a3bd5508939f89b6f10edf5cdf52c5b24eff45dcf6c4225",
+          "size": 151373,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐱",
+            "🐈",
+            "😺"
+          ],
+          "alt": "🐈",
+          "keywords": [
+            "cat",
+            "kitty",
+            "walk"
+          ],
+          "thumb": "BasicAnimals/cat.thumb.webp",
+          "thumb_sha256": "2e4f139586456ca8d6c506b52cfa17f4c46d8769d2a5bb7b5f7f8696cfb161f0",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4352917944119180393,
+          "access_hash": -5610450422971875182,
+          "name": "dog",
+          "file": "BasicAnimals/dog.webm",
+          "sha256": "cff8dab3e4125a8f5fdf88f9ab3c6468b3b8777cff052b3fc5be4b569c9ee85b",
+          "size": 146185,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.792,
+          "emoji": [
+            "🐕",
+            "🐶",
+            "🦮"
+          ],
+          "keywords": [
+            "dog",
+            "puppy",
+            "doggo"
+          ],
+          "thumb": "BasicAnimals/dog.thumb.webp",
+          "thumb_sha256": "6dd209aa344b1c1e6bfd797dab58ec68194fe64ecf48cbb4c91f098699a14ed4",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4325618064904712718,
+          "access_hash": -2339163681260466242,
+          "name": "fox",
+          "file": "BasicAnimals/fox.webm",
+          "sha256": "621461b297a6657ab646f812938e2c826f4ed96c8c161961466e7c63e8b0fbcd",
+          "size": 78059,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦊"
+          ],
+          "keywords": [
+            "fox"
+          ],
+          "thumb": "BasicAnimals/fox.thumb.webp",
+          "thumb_sha256": "b27959549994880854bdce21455f3f5661c3b0321c49763fbdb734c7eb5b9c6d",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4329799004332468307,
+          "access_hash": 695483275829755162,
+          "name": "panda",
+          "file": "BasicAnimals/panda.webm",
+          "sha256": "27d4a0c844ecd25f69396543ac2c67857224aca3086258ad5357189abf66cac5",
+          "size": 92298,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐼"
+          ],
+          "keywords": [
+            "panda",
+            "bear"
+          ],
+          "thumb": "BasicAnimals/panda.thumb.webp",
+          "thumb_sha256": "3d21ed06488e1c871b8d388a43c49f6ea3adaed4da84186dc9831c7555a04aea",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3593106183428312861,
+          "access_hash": 4594456630882986029,
+          "name": "koala",
+          "file": "BasicAnimals/koala.webm",
+          "sha256": "f79487c12b43c358e1cc542f0c000374a0e431860304256db7f0ce4431e7300b",
+          "size": 86546,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐨"
+          ],
+          "keywords": [
+            "koala"
+          ],
+          "thumb": "BasicAnimals/koala.thumb.webp",
+          "thumb_sha256": "d1d6fe5dd554589fd9987c72f6836ad581b38c15a986febd7ee870ecf67ec29f",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3485901970019314356,
+          "access_hash": 2784518299645508862,
+          "name": "see no evil",
+          "file": "BasicAnimals/see-no-evil-monkey.webm",
+          "sha256": "c40472b3ec59cbc6588dcb62bd379bab4f67f5967731b945bc0753324a48b655",
+          "size": 158126,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🙈",
+            "🐵",
+            "🫣"
+          ],
+          "keywords": [
+            "monkey",
+            "shy",
+            "oops"
+          ],
+          "thumb": "BasicAnimals/see-no-evil-monkey.thumb.webp",
+          "thumb_sha256": "13056d53d39f531718610fae150dd9001134da352f9189a28a15a7b4f1b1bb38",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1441262680101382475,
+          "access_hash": -405021313127907086,
+          "name": "hear no evil",
+          "file": "BasicAnimals/hear-no-evil-monkey.webm",
+          "sha256": "3c7d46b08dee4e7abccdf1fee9b9aa3e0fd3760821f7e715f3e929382fc6ab22",
+          "size": 158595,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐵",
+            "🙉"
+          ],
+          "alt": "🙉",
+          "keywords": [
+            "monkey",
+            "la la la"
+          ],
+          "thumb": "BasicAnimals/hear-no-evil-monkey.thumb.webp",
+          "thumb_sha256": "5823b3e0fe5bd93f4255861d105911843efa6e8d93f98cae3e770fb3172c5da2",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3649805666491362341,
+          "access_hash": 477408940388838247,
+          "name": "speak no evil",
+          "file": "BasicAnimals/speak-no-evil-monkey.webm",
+          "sha256": "a6388fa05d1bf8953954bf41797a41cc5ee9ebdd9516ccef6a9f15d6b39b1674",
+          "size": 139128,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐵",
+            "🙊",
+            "🤐",
+            "🤫"
+          ],
+          "alt": "🙊",
+          "keywords": [
+            "monkey",
+            "secret",
+            "oops"
+          ],
+          "thumb": "BasicAnimals/speak-no-evil-monkey.thumb.webp",
+          "thumb_sha256": "32d1e2283c52a13ee521daa9c27dbd969e33e7a8107425dda4469b38e8d0c665",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4433280577911048114,
+          "access_hash": 3238517517821219356,
+          "name": "tiger",
+          "file": "BasicAnimals/tiger-face.webm",
+          "sha256": "94487faf12624688c996f873d577156fe287f034dc7f5fb7cfbccf2c819efdd5",
+          "size": 78303,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐯",
+            "🐅"
+          ],
+          "keywords": [
+            "tiger"
+          ],
+          "thumb": "BasicAnimals/tiger-face.thumb.webp",
+          "thumb_sha256": "70e7954912cdfa7076c8f2b3c6b83f14662f62ae89fa8ad1ad941dbb531412c9",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1307388020151189197,
+          "access_hash": -4294272064205046733,
+          "name": "lion",
+          "file": "BasicAnimals/lion.webm",
+          "sha256": "4c502ea4847e09d0c9f147962ba5d3aa43576015466619181aeba2e2576d29bf",
+          "size": 110039,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦁"
+          ],
+          "keywords": [
+            "lion",
+            "king"
+          ],
+          "thumb": "BasicAnimals/lion.thumb.webp",
+          "thumb_sha256": "c3382e8d8922648dafac558ddd06bff0ab854700892fdf9c2a04f3610a957836",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1694939332105638868,
+          "access_hash": -1211955482895608626,
+          "name": "frog",
+          "file": "BasicAnimals/frog.webm",
+          "sha256": "abe06e75f9bb04826d209de18612c0c835646a05984bb921f75a3d722a5eb11f",
+          "size": 82607,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐸"
+          ],
+          "keywords": [
+            "frog",
+            "toad"
+          ],
+          "thumb": "BasicAnimals/frog.thumb.webp",
+          "thumb_sha256": "ceec9f7c0986a4a1473bc7becc973e95a820537c8a7e194b85bcb214b2b3ca3a",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3858012187225158882,
+          "access_hash": -4609750731912056892,
+          "name": "unicorn",
+          "file": "BasicAnimals/unicorn.webm",
+          "sha256": "bba151ab19a735b229ba83c3b5bd8b9ff5308e3a3844bef13a727f6c85085a8c",
+          "size": 89547,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦄",
+            "🌈"
+          ],
+          "keywords": [
+            "unicorn",
+            "magic"
+          ],
+          "thumb": "BasicAnimals/unicorn.thumb.webp",
+          "thumb_sha256": "9fa5d6ab321aec77f0f4fce6dcd4a158e53215a2854e721987bacc1063784bf2",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3585387276462778887,
+          "access_hash": 2480556004785793491,
+          "name": "owl",
+          "file": "BasicAnimals/owl.webm",
+          "sha256": "7035489f8a57f7f2b9ef5e5233f38834a37553123030051c7420596d9bc65b16",
+          "size": 42329,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦉",
+            "👀"
+          ],
+          "keywords": [
+            "owl",
+            "bird"
+          ],
+          "thumb": "BasicAnimals/owl.thumb.webp",
+          "thumb_sha256": "71ed79159b729c08eebdb291eed84c4ce881f74928eaabc70b83a42698bf8082",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1395757807518373695,
+          "access_hash": -7989107943409123439,
+          "name": "penguin",
+          "file": "BasicAnimals/penguin.webm",
+          "sha256": "e2606c03c8f07eb9ae991ac84f890f061eff5546e34424b2cb7e55cc20d3cb65",
+          "size": 110044,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.0,
+          "emoji": [
+            "🐧"
+          ],
+          "keywords": [
+            "penguin",
+            "bird"
+          ],
+          "thumb": "BasicAnimals/penguin.thumb.webp",
+          "thumb_sha256": "6a5c85bc6578e44e0928a676442657232d118eabe7b04db186909559a950d431",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 4336637429793021761,
+          "access_hash": -6873910138521114156,
+          "name": "chick",
+          "file": "BasicAnimals/hatching-chick.webm",
+          "sha256": "81d00648cdcc5e88d5ffca3817f2285b9a58e85929e8cf5fde500b120c3f99f6",
+          "size": 117237,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐣",
+            "🐤",
+            "🐥"
+          ],
+          "keywords": [
+            "chick",
+            "bird",
+            "baby"
+          ],
+          "thumb": "BasicAnimals/hatching-chick.thumb.webp",
+          "thumb_sha256": "01585af747333121ac1908cc812e42f53b39d9f43b34b0cac064c9aee83d9076",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1708829536114425021,
+          "access_hash": 1365962340176324704,
+          "name": "hamster",
+          "file": "BasicAnimals/hamster.webm",
+          "sha256": "4494154249b095f83f0569ff505d1dc16260041306facdde2b0fea42e65d7b6a",
+          "size": 80927,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐹",
+            "🐭"
+          ],
+          "keywords": [
+            "hamster"
+          ],
+          "thumb": "BasicAnimals/hamster.thumb.webp",
+          "thumb_sha256": "205f0dd73c70ccfec0286b527850145a72ef74cabee28774a5a3b5fe978eb3db",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1779108934516682125,
+          "access_hash": 1987314162919870206,
+          "name": "bunny",
+          "file": "BasicAnimals/rabbit-face.webm",
+          "sha256": "2f8acf43402a2eadbace5b92cd09a413376d149a3e942deadfaf265d362bf51e",
+          "size": 150793,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐰",
+            "🐇"
+          ],
+          "keywords": [
+            "rabbit",
+            "bunny"
+          ],
+          "thumb": "BasicAnimals/rabbit-face.thumb.webp",
+          "thumb_sha256": "51339626ce689a22b64d5b71ce7800db6ee1975e78f223e9af26d59a34f62388",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3622399101562984918,
+          "access_hash": -5401527342837271948,
+          "name": "pig",
+          "file": "BasicAnimals/pig-face.webm",
+          "sha256": "66c02a26630926544d1a8deff3a4a708058ef9ae63f85d8dbb4dd4033de298dd",
+          "size": 88693,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐷",
+            "🐖",
+            "🐽"
+          ],
+          "keywords": [
+            "pig",
+            "piggy"
+          ],
+          "thumb": "BasicAnimals/pig-face.thumb.webp",
+          "thumb_sha256": "01e015081698206cb7113e20fb54cbc79e55da220318874df75a0aaad70c888a",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3512538344021173006,
+          "access_hash": -4887935854937209400,
+          "name": "cow",
+          "file": "BasicAnimals/cow-face.webm",
+          "sha256": "9660fbc46490aa2bfebb20cea403b2dbd320b8f27b78f6a9a5fe24665bd617a1",
+          "size": 119035,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐮",
+            "🐄"
+          ],
+          "keywords": [
+            "cow",
+            "moo"
+          ],
+          "thumb": "BasicAnimals/cow-face.thumb.webp",
+          "thumb_sha256": "92ac286a0e32db5397d6fbda530e9178aa87a9dced9698055aed37a5380ccfc2",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1845323496989064001,
+          "access_hash": -3208199931974460612,
+          "name": "bear",
+          "file": "BasicAnimals/bear.webm",
+          "sha256": "67c43940327af43f1c7b88f1593e7c89989235e6d572d30922be67829e343e30",
+          "size": 116888,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐻",
+            "🧸"
+          ],
+          "keywords": [
+            "bear"
+          ],
+          "thumb": "BasicAnimals/bear.thumb.webp",
+          "thumb_sha256": "a08c3a7816f17317764e42f220dfc4dfda3dff85888b2ce5e28fafad0ef3f57e",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3756255810578779673,
+          "access_hash": -2582747691362987437,
+          "name": "turtle",
+          "file": "BasicAnimals/turtle.webm",
+          "sha256": "8cc16a5458e94df5b93668de5bc04cb02e5231813c89c2a0c5a679bf58ce1e7b",
+          "size": 53893,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐢"
+          ],
+          "keywords": [
+            "turtle",
+            "hide"
+          ],
+          "thumb": "BasicAnimals/turtle.thumb.webp",
+          "thumb_sha256": "0137123450a7c06f80a6c8adb89b63ed4025677cf1599289008c184ee8c5d3ec",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3569523943771936897,
+          "access_hash": 4999869652320898001,
+          "name": "octopus",
+          "file": "BasicAnimals/octopus.webm",
+          "sha256": "751a1ff06cd67494f041c4c3f80c0a9525dd477823ce8ef74ac2b3f003f17355",
+          "size": 161299,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐙"
+          ],
+          "keywords": [
+            "octopus"
+          ],
+          "thumb": "BasicAnimals/octopus.thumb.webp",
+          "thumb_sha256": "3c55821297234ed52d6c5b94e8846d47e3600fb99afa281ed63b5848ac9137bb",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1600227533999292102,
+          "access_hash": 6197384359343338517,
+          "name": "whale",
+          "file": "BasicAnimals/spouting-whale.webm",
+          "sha256": "7334ac6fed1c3ab0e495a1cb18bb3ed66493d4af1caee250b67681d4ce7b9139",
+          "size": 126521,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐳",
+            "🐋"
+          ],
+          "keywords": [
+            "whale"
+          ],
+          "thumb": "BasicAnimals/spouting-whale.thumb.webp",
+          "thumb_sha256": "ab77f4a1904b55d70ac2ab7c91cb10db29a8819b43e70ae8426fbf456aec03f5",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1528216166275759976,
+          "access_hash": 4193076127365211472,
+          "name": "butterfly",
+          "file": "BasicAnimals/butterfly.webm",
+          "sha256": "9e99408e93b2c31ea9650f803e4404909af0c11507fe5ec2e3861589c8538b46",
+          "size": 191766,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦋"
+          ],
+          "keywords": [
+            "butterfly"
+          ],
+          "thumb": "BasicAnimals/butterfly.thumb.webp",
+          "thumb_sha256": "3825f1d56db35e6d12da5183b325811342c5bb9b0928c0721b87df1f1f336abd",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1258585715916767689,
+          "access_hash": 162174049333665640,
+          "name": "bee",
+          "file": "BasicAnimals/honeybee.webm",
+          "sha256": "cc68da133aa83510741347fad460367503d30c2600ad4e0856944b2cce5ec203",
+          "size": 140643,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🐝"
+          ],
+          "keywords": [
+            "bee",
+            "honey"
+          ],
+          "thumb": "BasicAnimals/honeybee.thumb.webp",
+          "thumb_sha256": "34d9abf911782ab7222189e50ebf45cdbcf66b3b4aea66d8494eed036642d7d2",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 1492955354172237605,
+          "access_hash": -5391315839967725453,
+          "name": "sloth",
+          "file": "BasicAnimals/sloth.webm",
+          "sha256": "715788acf79c780a298e90c071f62233afb9fc7c0843d212d10687fa399968b6",
+          "size": 136268,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🦥",
+            "🥱",
+            "😴"
+          ],
+          "keywords": [
+            "sloth",
+            "lazy",
+            "sleepy"
+          ],
+          "thumb": "BasicAnimals/sloth.thumb.webp",
+          "thumb_sha256": "e8b2327541080578c7586bc0b9fd0c9bc5778b41aafb8ac8fc2311b51f8f9a65",
+          "date": "2026-12-21T00:00:00Z"
+        },
+        {
+          "document_id": 3460109046912857216,
+          "access_hash": 4702138063214996011,
+          "name": "raccoon",
+          "file": "BasicAnimals/raccoon.webm",
+          "sha256": "ec2ad336d45246a550d82e9066f1e67cde4b533d0c2fd77689b3ac4d914dc7db",
+          "size": 116204,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.792,
+          "emoji": [
+            "🦝"
+          ],
+          "keywords": [
+            "raccoon"
+          ],
+          "thumb": "BasicAnimals/raccoon.thumb.webp",
+          "thumb_sha256": "d6beafd77ab091828dae139efebb4c52069702966cf1d686aad13c2c1b646647",
+          "date": "2026-12-21T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "format": 1,
+  "pack_id": "owpengram-classic-stickers",
+  "kind": "stickers",
+  "name": "Classic Stickers",
+  "version": 1,
+  "author": "OwpenGram",
+  "description": "30 animated everyday stickers (greetings, reactions, hearts) with a white outline.",
+  "license": "MIT",
+  "license_note": "Made from Microsoft Fluent Emoji (MIT License, Copyright (c) Microsoft Corporation). Not affiliated with or endorsed by Microsoft.",
+  "homepage": "https://github.com/owpengram/owpengram-stickerpacks",
+  "sets": [
+    {
+      "id": 3616390651919801038,
+      "access_hash": -6924025349197319546,
+      "short_name": "BasicStickers",
+      "title": "Classic Stickers",
+      "type": "stickers",
+      "format": "video",
+      "official": true,
+      "featured": true,
+      "featured_order": 200,
+      "installed_by_default": false,
+      "thumb_document_id": 1593059589065872018,
+      "items": [
+        {
+          "document_id": 1593059589065872018,
+          "access_hash": -7262180627211525606,
+          "name": "hi",
+          "file": "BasicStickers/waving-hand.webm",
+          "sha256": "8000d1c9d6fbf47f5828ebc167c45124c236a619145e54bfa7ee487a9a642b6f",
+          "size": 200706,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.042,
+          "emoji": [
+            "👋",
+            "🙋"
+          ],
+          "thumb": "BasicStickers/waving-hand.thumb.webp",
+          "thumb_sha256": "40021ad219e47e8e720bec1f721b4f803869c5820657a7375b1d6fd15d323989",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1523987879123030911,
+          "access_hash": -3450106194343931379,
+          "name": "ok",
+          "file": "BasicStickers/ok-hand.webm",
+          "sha256": "f566bcb530c7d6ce29ef7cc60bc0dd256e01cc84a6c08c37100a0d63d15eb630",
+          "size": 115115,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "👌"
+          ],
+          "thumb": "BasicStickers/ok-hand.thumb.webp",
+          "thumb_sha256": "15fea07e5d0cf8df32f25e450113581d9394abb8b2feaf2782030372d132d6d5",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4448451931558936403,
+          "access_hash": 752808392234307368,
+          "name": "yes",
+          "file": "BasicStickers/thumbs-up.webm",
+          "sha256": "5f9915cdac25eeafa23781273a40f80f429b324ca81692198bf5eef0c1bd5bda",
+          "size": 69948,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.125,
+          "emoji": [
+            "👌",
+            "👍",
+            "✅"
+          ],
+          "alt": "👍",
+          "thumb": "BasicStickers/thumbs-up.thumb.webp",
+          "thumb_sha256": "3a536949c933737c1732699af278f2fbb431c6dca361bdcfeff396fed53abeca",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2138078369934574977,
+          "access_hash": -1190816225251718917,
+          "name": "no",
+          "file": "BasicStickers/thumbs-down.webm",
+          "sha256": "faf2bc40660cd44cf82058d12a11b597cd29c2ef18119c8162341bd4cec866c7",
+          "size": 78751,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.542,
+          "emoji": [
+            "👎",
+            "❌",
+            "🚫"
+          ],
+          "thumb": "BasicStickers/thumbs-down.thumb.webp",
+          "thumb_sha256": "b8ce91431f99d2f629c91fe41a71517c262d9ed2c373241471e464c286afc051",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3557570839291886083,
+          "access_hash": -3660369796070696594,
+          "name": "lol",
+          "file": "BasicStickers/face-with-tears-of-joy.webm",
+          "sha256": "c24e4be1da6cfff3f08992499771c594f583633948ccb598eabb39ee7583f922",
+          "size": 79051,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.0,
+          "emoji": [
+            "😂",
+            "😆",
+            "🤣"
+          ],
+          "thumb": "BasicStickers/face-with-tears-of-joy.thumb.webp",
+          "thumb_sha256": "1d5175d0507b7ea93baf6217b73f2093ff9575b1b1cc0b3573c033f44b1815f9",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4129785359283639970,
+          "access_hash": -8728032815859815711,
+          "name": "thanks",
+          "file": "BasicStickers/folded-hands.webm",
+          "sha256": "83f69bf659e3219989afc5943f2ab359ab22763bd130adc0c1f34ab078baae07",
+          "size": 104906,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🙏",
+            "🤲"
+          ],
+          "thumb": "BasicStickers/folded-hands.thumb.webp",
+          "thumb_sha256": "a335de02f2cc98a2cf394c195034cb88bc6e3a4cc2e6decef1d47771c45b0d56",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4123865697323786414,
+          "access_hash": -5289034798203552502,
+          "name": "love",
+          "file": "BasicStickers/smiling-face-with-hearts.webm",
+          "sha256": "6f3b65480e76bf6d090206dbf7edb6e1d997971b0f4d0dbdf367ffd533cf29e2",
+          "size": 142399,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🥰",
+            "😍",
+            "💕"
+          ],
+          "thumb": "BasicStickers/smiling-face-with-hearts.thumb.webp",
+          "thumb_sha256": "fbf0145e54d83f60dedaab2ff068b2fa4f85e9e2f176ebd97fdcebffaa4a6287",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3721159614224642674,
+          "access_hash": 1190939384389646201,
+          "name": "heart",
+          "file": "BasicStickers/red-heart.webm",
+          "sha256": "d1ac6d4ea3625ffdccd27314f29470b44440f0662e1f23f0f3780b409b9e165b",
+          "size": 90769,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "❤️",
+            "💖",
+            "💗"
+          ],
+          "thumb": "BasicStickers/red-heart.thumb.webp",
+          "thumb_sha256": "e27bc170ce809e835b7a4cf430e03cf1214000b172ebbf087130fcab7515d771",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4434021484935052918,
+          "access_hash": 8658141261580842801,
+          "name": "wow",
+          "file": "BasicStickers/astonished-face.webm",
+          "sha256": "1c14cbf9e5f6e289e038df5096c9835b0362b0a008cb54cc71cb861c3827d509",
+          "size": 72807,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😲",
+            "😮",
+            "😯"
+          ],
+          "thumb": "BasicStickers/astonished-face.thumb.webp",
+          "thumb_sha256": "6299c3610d0737b98ed8d178b96c30d6b32ba1ab2d56e897ed404cb5fef3ad39",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4271622437002659771,
+          "access_hash": 1124003476150009573,
+          "name": "sad",
+          "file": "BasicStickers/crying-face.webm",
+          "sha256": "00acc15ee61e786627129578a7aa0cb4654f2df2c02e430db24bb13e539691ba",
+          "size": 83588,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😢",
+            "😔",
+            "😞"
+          ],
+          "thumb": "BasicStickers/crying-face.thumb.webp",
+          "thumb_sha256": "a4292568a8f2d650564cc252577537219ca6df0b92c54904e7be0c1004386df6",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1202284262725462304,
+          "access_hash": 5958906850382014117,
+          "name": "cry",
+          "file": "BasicStickers/loudly-crying-face.webm",
+          "sha256": "d6ea1ea283c763301ffde60de54240b48520dae98bb91be8b53b9d7c836b4d2e",
+          "size": 90255,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😭",
+            "😿"
+          ],
+          "thumb": "BasicStickers/loudly-crying-face.thumb.webp",
+          "thumb_sha256": "c3e93507844071f169de29a23eb5c2371624cd11bc164caa895f5757e543c10b",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3668529790426387520,
+          "access_hash": 901297126255907904,
+          "name": "angry",
+          "file": "BasicStickers/pouting-face.webm",
+          "sha256": "e26d427adee67b4e1131122189ea7afa17a231d8099902e9f7cd1b9625da47f3",
+          "size": 98554,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😡",
+            "😠",
+            "🤬"
+          ],
+          "thumb": "BasicStickers/pouting-face.thumb.webp",
+          "thumb_sha256": "a27fd85b7a97e33fec881dbac374792a87a320980e75d67ac3a54eebea2cc62f",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3797164752373934204,
+          "access_hash": 1074840523309268339,
+          "name": "hmm",
+          "file": "BasicStickers/thinking-face.webm",
+          "sha256": "f566e1355dc26f6685754bcbedf358126bdede4f9872030b15caf95c25707c00",
+          "size": 91113,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🤔",
+            "🧐"
+          ],
+          "thumb": "BasicStickers/thinking-face.thumb.webp",
+          "thumb_sha256": "62c345569297ed1b12cadcce689c2328e11d9b6a6c7cdcc48752b25e658200fb",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4363765872497429517,
+          "access_hash": -7752851275033225087,
+          "name": "facepalm",
+          "file": "BasicStickers/person-facepalming.webm",
+          "sha256": "422d73ad785775e378a519830d43c3aa1e6a096113da9f62c8827fb2cca5c23d",
+          "size": 84583,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🤦",
+            "🤦‍♂️",
+            "🤦‍♀️"
+          ],
+          "thumb": "BasicStickers/person-facepalming.thumb.webp",
+          "thumb_sha256": "5fcaee0a163872fc1c79de604a0447b3c2395b63c43a1ada8b0884562ff32d81",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4403547736511229519,
+          "access_hash": 411940844720928497,
+          "name": "shrug",
+          "file": "BasicStickers/person-shrugging.webm",
+          "sha256": "a098b16d2e572bd5464e35ce9be73e8eb9c34f2c87a438b941c3d1b89b0ab09d",
+          "size": 109695,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🤷",
+            "🤷‍♂️",
+            "🤷‍♀️"
+          ],
+          "thumb": "BasicStickers/person-shrugging.thumb.webp",
+          "thumb_sha256": "e21704c7b3e1cd926d83085fe10913b98bf022436fb7f304aba5fd193cab1f8e",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3597591191170012303,
+          "access_hash": 2546523886767208196,
+          "name": "party",
+          "file": "BasicStickers/partying-face.webm",
+          "sha256": "7a8b5b6a75e7ffb67fac1520c11cb485707f0d4b56bc69c15b1ee2b1448a7af8",
+          "size": 168099,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🥳",
+            "🎊"
+          ],
+          "thumb": "BasicStickers/partying-face.thumb.webp",
+          "thumb_sha256": "e118b50d1c9d30c98ee1a201f5a93556c5ca489295e6275d6bc34c14b6162227",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4006502547979453232,
+          "access_hash": 7651465213415971315,
+          "name": "congrats",
+          "file": "BasicStickers/party-popper.webm",
+          "sha256": "074b43fb46ad6e6118d3930f443d6377b07755913809bd11c9a7b4d83cfa1956",
+          "size": 187847,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.542,
+          "emoji": [
+            "🎊",
+            "🎉",
+            "🥂"
+          ],
+          "alt": "🎉",
+          "thumb": "BasicStickers/party-popper.thumb.webp",
+          "thumb_sha256": "85da86174e27d68f8bc002cd3444796c55c074cf504e20fc2628ab88a800d334",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2005312669109960058,
+          "access_hash": 5192416596017828939,
+          "name": "coffee",
+          "file": "BasicStickers/hot-beverage.webm",
+          "sha256": "e3d0f55eb186e90ef6f0a53ebc8b235884121f346f805478057c3091081977ac",
+          "size": 105138,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "☕",
+            "🍵"
+          ],
+          "thumb": "BasicStickers/hot-beverage.thumb.webp",
+          "thumb_sha256": "7477d83a17503ca47fed22c1763a2bf5f22155f06a8d87e1d27b7eca82becb97",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 2287215194713294000,
+          "access_hash": -1310627498330930098,
+          "name": "sleep",
+          "file": "BasicStickers/sleeping-face.webm",
+          "sha256": "376907970a8f6860b5526c76100c51faf5c0fafbc0f3d248fa16f3da9e4e6068",
+          "size": 94177,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😴",
+            "💤",
+            "😪"
+          ],
+          "thumb": "BasicStickers/sleeping-face.thumb.webp",
+          "thumb_sha256": "85bf8c6bf1b13b92c974665689f32824f7ecf6913db521cb27cec433f591e3b4",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1472795715287773131,
+          "access_hash": 5273149217261274924,
+          "name": "cool",
+          "file": "BasicStickers/smiling-face-with-sunglasses.webm",
+          "sha256": "f0bb958c64298b40c0fe1c8d17ab3f45e5c8658c7d4b20c73885fe2bf70d2bad",
+          "size": 83756,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😎",
+            "🆒"
+          ],
+          "thumb": "BasicStickers/smiling-face-with-sunglasses.thumb.webp",
+          "thumb_sha256": "be0c2093d4b6e3d0aec873f5108fbf0c91e310786e3cf3b0945a69a728573444",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1382404558352535716,
+          "access_hash": 3080484672622858507,
+          "name": "fire",
+          "file": "BasicStickers/fire.webm",
+          "sha256": "d5d4866b2bf3e0d5be16640dad0214a23988a0cfe55f72d3aa081fa2638290d5",
+          "size": 74512,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.0,
+          "emoji": [
+            "🔥",
+            "❤️‍🔥"
+          ],
+          "thumb": "BasicStickers/fire.thumb.webp",
+          "thumb_sha256": "905dad96825632507c2346ac571601f02637547f3743b3bec576ae510b667422",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1413487874090281562,
+          "access_hash": -4495529933247894615,
+          "name": "clap",
+          "file": "BasicStickers/clapping-hands.webm",
+          "sha256": "64ca682e492add6bc90c13c97fc22b218300268344268b290a175ab23abe5d88",
+          "size": 92226,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 1.167,
+          "emoji": [
+            "👍",
+            "👏"
+          ],
+          "alt": "👏",
+          "thumb": "BasicStickers/clapping-hands.thumb.webp",
+          "thumb_sha256": "dfd59c5802310e7e48d1cf99e31201957d689b2f9dda6c5c78e1fbad6bf4ad88",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3774857485813638413,
+          "access_hash": -7550094274489601706,
+          "name": "100",
+          "file": "BasicStickers/hundred-points.webm",
+          "sha256": "bf5278dbe895f9b8b34e74855995c74abc30fdd61b3a4988485f7e63ceb57f96",
+          "size": 167838,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.0,
+          "emoji": [
+            "💯",
+            "💪"
+          ],
+          "thumb": "BasicStickers/hundred-points.thumb.webp",
+          "thumb_sha256": "3d58f8423290bf07592e621fa9b4a644b73089565147ccea60c8c2680a2357e0",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 3695770163666280179,
+          "access_hash": -1458449305281534108,
+          "name": "eyes",
+          "file": "BasicStickers/eyes.webm",
+          "sha256": "b1ab6490452381ad29f58c8aff63d0743690c173fab7895db05ef81480cce8b0",
+          "size": 36500,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.042,
+          "emoji": [
+            "👀",
+            "👁"
+          ],
+          "thumb": "BasicStickers/eyes.thumb.webp",
+          "thumb_sha256": "e4c262684f41cb01da120508e299a3f7f22cfdefcfbd27b15746908788fe4722",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1158652168686587455,
+          "access_hash": -1359821293148365464,
+          "name": "mind blown",
+          "file": "BasicStickers/exploding-head.webm",
+          "sha256": "71f4fa5e925779546df38f21b88f824d1d72824fd25ddbd961c1bb6d8764f78c",
+          "size": 179106,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🤯",
+            "😵"
+          ],
+          "thumb": "BasicStickers/exploding-head.thumb.webp",
+          "thumb_sha256": "b5fc22679091455fe916dec8c9946a442268c7bca23bcf0e4463ce9cc171bf32",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1619278267992145261,
+          "access_hash": 798649857042859336,
+          "name": "scared",
+          "file": "BasicStickers/face-screaming-in-fear.webm",
+          "sha256": "20d3d70d26d210ab59e6cf5cb13f0acaa4cd0da702f7572d804dfd388fcd49fa",
+          "size": 91910,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.333,
+          "emoji": [
+            "😱",
+            "😨",
+            "😰"
+          ],
+          "thumb": "BasicStickers/face-screaming-in-fear.thumb.webp",
+          "thumb_sha256": "def5bc1316683201293d18df55ac86110cf9412fc68a4e8267bd406061b907bf",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1462020077323921845,
+          "access_hash": -8916281171847291599,
+          "name": "kiss",
+          "file": "BasicStickers/face-blowing-a-kiss.webm",
+          "sha256": "acd2cec06fa89a75056d6df6f7e5e85331264d068c422810c4fce19e5a115e91",
+          "size": 118795,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "😘",
+            "😗",
+            "💋"
+          ],
+          "thumb": "BasicStickers/face-blowing-a-kiss.thumb.webp",
+          "thumb_sha256": "85790a4c78b55be406239cbea5447ce916f7be6a7be42db0b671e7befd3f92ce",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 4331865938355738784,
+          "access_hash": 6298024746864848121,
+          "name": "hug",
+          "file": "BasicStickers/hugging-face.webm",
+          "sha256": "f449e5b729b4df59af3a00fa7283217114148df9cb53f2e9ca82004ae6b8fef4",
+          "size": 122743,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🤗",
+            "🫂"
+          ],
+          "thumb": "BasicStickers/hugging-face.thumb.webp",
+          "thumb_sha256": "b196810ac01b1c7383e1c19a9b71bf1e1bd22e8b93e8c13444b30080d25ed6ca",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1406258729057761542,
+          "access_hash": 2903391327056521366,
+          "name": "strong",
+          "file": "BasicStickers/flexed-biceps.webm",
+          "sha256": "89843e2d18f3e4adf3b4f285a81bbd7e8dd0a3212fb1de9b4e238ae73c9d5b81",
+          "size": 108789,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "💪",
+            "🏋"
+          ],
+          "thumb": "BasicStickers/flexed-biceps.thumb.webp",
+          "thumb_sha256": "c9d3fd1b4af203bb10b04eb4f10258046a09132b4a69d37ad69f13d3f78b0981",
+          "date": "2026-12-20T00:00:00Z"
+        },
+        {
+          "document_id": 1364119740999096096,
+          "access_hash": -7774071718303406645,
+          "name": "let's go",
+          "file": "BasicStickers/rocket.webm",
+          "sha256": "608269c4c366ca7e40f7add6645b0bb1cecc5ff9e7f6f8acb9b4f58d2d3747c6",
+          "size": 139460,
+          "mime": "video/webm",
+          "width": 512,
+          "height": 512,
+          "duration": 2.917,
+          "emoji": [
+            "🚀"
+          ],
+          "thumb": "BasicStickers/rocket.thumb.webp",
+          "thumb_sha256": "d4ecbc198296565bb4e163b967947a17c847978a4319f1a88ac0c8a15a9d175e",
+          "date": "2026-12-20T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
