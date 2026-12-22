@@ -86,3 +86,6 @@ video stickers with an added outline. See [LICENSE](LICENSE) and
 [ATTRIBUTION.md](ATTRIBUTION.md); every pack zip carries the MIT notice. The
 sets are not affiliated with or endorsed by Microsoft, and "Microsoft" /
 "Fluent" are not used in their names.
+
+The code in `tools/` (pack checker and builders) is licensed under the
+Apache License 2.0, see [tools/LICENSE](tools/LICENSE).
