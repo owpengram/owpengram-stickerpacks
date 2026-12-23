@@ -22,16 +22,18 @@ switches from the old built-in sets to these packs.
 
 ## Install a pack on your server
 
-1. Download `<pack>-v<N>.zip` from this repository's `dist/` folder (or its
-   releases).
+1. Download `<pack>-v<N>.zip` from this repository's
+   [releases](https://github.com/owpengram/owpengram-stickerpacks/releases/latest)
+   (or its `dist/` folder).
 2. Optional: check it (Python 3.9+, Pillow, ffprobe):
    `python -I tools/check.py owpengram-animals-v1.zip`
-3. In the admin panel open the sticker packs page, choose **Upload pack** and
+3. In the admin panel open **Stickers → Packs**, choose **Upload pack** and
    drop the zip. The server checks it and shows a dry run (sets, stickers,
-   what is new, what is reused); nothing changes until you confirm **Import**.
+   what is new, what is reused); nothing changes until you confirm
+   **Import pack**.
 
 Or copy the zip into the server's sticker packs folder and restart the server
-(or rescan the folder in the admin panel). The exact page and folder names are
+(or press **Rescan folder** on the same tab). The exact folder names are
 in the server's documentation (`docs/sticker-packs.md` in owpengram-server).
 
 **Update**: install the newer zip the same way. The set is updated in place:
@@ -77,6 +79,17 @@ thumbnail <= 32 KB, <= 128 px. Full rules: [FORMAT.md](FORMAT.md).
 `tools/` is the same in `owpengram-stickerpacks` and `owpengram-emojipacks`;
 keep the copies identical. `tools/convert_seed.py` is the one-time converter
 that made v1 of these packs from the server's old `data/sticker-seed` folder.
+
+## Part of the OwpenGram project
+
+- 🚀 [Server](https://github.com/owpengram/owpengram-server)
+- 💻 [Desktop client](https://github.com/owpengram/owpengram-desktop-client)
+- 🤖 [Android client](https://github.com/owpengram/owpengram-android-client)
+- 📱 [iPhone client](https://github.com/owpengram/owpengram-ios)
+- 🌐 [Web client](https://github.com/owpengram/owpengram-web-client)
+- 🎁 [Gift packs](https://github.com/owpengram/owpengram-giftpacks) ·
+  [Emoji packs](https://github.com/owpengram/owpengram-emojipacks) ·
+  [GIF packs](https://github.com/owpengram/owpengram-gifpacks)
 
 ## Licence
 
